@@ -1,0 +1,12 @@
+{
+  "name": "projectsem4",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios"
+  },
+  "devDependencies": {
+    "@react-native-community/cli": "^20.1.1"
+  }
+}
